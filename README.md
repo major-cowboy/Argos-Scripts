@@ -15,7 +15,7 @@ Each script is self-contained, well-documented, and follows Argos's output forma
 | [**LXC Containers**](./lxc.5s+.sh) | Displays the number of running LXC containers in the top bar. Expands to show each container's status (running/stopped) with one-click actions to start, stop, restart, or open a shell — all without leaving the panel. |
 | [**Web Bookmarks**](./web-bookmarks.sh) | A customizable quick-launch panel for your most-used internal web apps. Edit the `BOOKMARKS` array to add or remove shortcuts to any URL. |
 
-> **Note:** Each script is short, easily reviewable, and AI-assisted in writing. Review the code yourself before using — you always know what's running in your system.
+> **Note:** Each script is short, easily reviewable, and AI-assisted in writing. Review the code yourself before using — you should always know what's running in your system.
 
 ## Installation
 
