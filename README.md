@@ -1,6 +1,6 @@
-# Argos Scripts
+# Argos Scripts for GNOME Top Panel
 
-A collection of [Argos](https://github.com/p-e-w/argos) plugins — Bash scripts that bring system info, app integrations, and custom utilities to the GNOME top bar.
+My personal collection of [Argos](https://github.com/p-e-w/argos) plugins — Bash scripts that bring system info, app integrations, and custom utilities to the GNOME top bar.
 
 ## Overview
 
